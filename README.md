@@ -1,3 +1,5 @@
+> **Aplicação online:** [https://mvneves-dev.github.io/multiatendimento-com-i-a/](https://mvneves-dev.github.io/multiatendimento-com-i-a/)
+
 ﻿# Multiatendimento com IA
 
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?logo=react&logoColor=111)](https://react.dev/)
